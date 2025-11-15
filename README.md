@@ -1,0 +1,1 @@
+# LifeMaintenance is an app that will help people with life maintenance, for themselves and their house and home. Lie, when to change airfilters, doc checkups (non-HIPAA), and everything else. Main focus to start is home management/ maintenance, and meal prep stuff (like, when did you make them and when to eat by, etc
